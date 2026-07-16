@@ -1,0 +1,14 @@
+{
+    "project_uid": "prj-1784153701365",
+    "project_slug": "new-automation-project",
+    "name": "New Automation Project",
+    "description": "Project workspace managed by Codex agents.",
+    "github_ssh_url": "git@github.com:Md-shefat-masum/test_agent.git",
+    "base_branch": "main",
+    "agent_branch": "codex/new-automation-project",
+    "git_user_name": "shefat",
+    "git_user_email": "mshefat924@gmail.com",
+    "tmux_session": "codex-new-automation-project",
+    "created_at": "2026-07-15T22:15:48+00:00",
+    "updated_at": "2026-07-15T22:29:43+00:00"
+}
